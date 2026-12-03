@@ -34,7 +34,7 @@
   <!-- Fonts: Tiro Bangla (headings) + Hind Siliguri (body) + Poppins (English) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css" />
 </head>
@@ -113,7 +113,7 @@
     <div class="hero-photo">
       <div class="photo-glow"></div>
       <div class="photo-frame">
-        <img src="assets/sagar-sir.jpeg" alt="Md Sagor Hossen — Sagar Sir" onerror="this.style.display='none';this.parentElement.classList.add('placeholder')" />
+        <img src="assets/sagar-sir.jpeg" alt="Md Sagor Hossen — Sagar Sir" width="340" height="425" fetchpriority="high" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('placeholder')" />
         <div class="photo-placeholder">
           <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg>
           <small data-bn="সাগর স্যারের ছবি" data-en="Sagar Sir's Photo">সাগর স্যারের ছবি</small>
@@ -124,7 +124,7 @@
         <small data-bn="পরিচালক" data-en="Director">পরিচালক</small>
       </div>
       <div class="float-chip chip-1">
-        <span class="chip-num">10+</span>
+        <span class="chip-num" data-bn="১০+" data-en="10+">১০+</span>
         <span data-bn="বছরের অভিজ্ঞতা" data-en="Years Exp.">বছরের অভিজ্ঞতা</span>
       </div>
       <div class="float-chip chip-2">
@@ -138,9 +138,9 @@
 <!-- ===================== STATS ===================== -->
 <section class="stats">
   <div class="container stats-grid">
-    <div class="stat"><strong>10+</strong><span data-bn="বছরের অভিজ্ঞতা" data-en="Years Experience">বছরের অভিজ্ঞতা</span></div>
-    <div class="stat"><strong>3</strong><span data-bn="শ্রেণি স্তর" data-en="Class Levels">শ্রেণি স্তর</span></div>
-    <div class="stat"><strong>5+</strong><span data-bn="বিষয়" data-en="Subjects">বিষয়</span></div>
+    <div class="stat"><strong data-bn="১০+" data-en="10+">১০+</strong><span data-bn="বছরের অভিজ্ঞতা" data-en="Years Experience">বছরের অভিজ্ঞতা</span></div>
+    <div class="stat"><strong data-bn="৩" data-en="3">৩</strong><span data-bn="শ্রেণি স্তর" data-en="Class Levels">শ্রেণি স্তর</span></div>
+    <div class="stat"><strong data-bn="৫+" data-en="5+">৫+</strong><span data-bn="বিষয়" data-en="Subjects">বিষয়</span></div>
     <div class="stat"><strong>MSc</strong><span data-bn="গণিতে" data-en="in Mathematics">গণিতে</span></div>
   </div>
 </section>
@@ -226,7 +226,7 @@
           <li data-bn="ইংরেজি" data-en="English">ইংরেজি</li>
           <li data-bn="বিজ্ঞান" data-en="Science">বিজ্ঞান</li>
         </ul>
-        <a href="https://wa.me/8801723324738" target="_blank" rel="noopener" class="link-arrow" data-bn="বিস্তারিত জানুন" data-en="Learn more">বিস্তারিত জানুন</a>
+        <a href="https://wa.me/8801723324738?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%20%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%2C%20%E0%A7%AC%E0%A6%B7%E0%A7%8D%E0%A6%A0-%E0%A7%AE%E0%A6%AE%20%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%B0%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener" class="link-arrow" data-bn="বিস্তারিত জানুন" data-en="Learn more">বিস্তারিত জানুন</a>
       </article>
       <article class="course-card featured">
         <div class="course-badge">02</div>
@@ -239,16 +239,16 @@
           <li data-bn="রসায়ন" data-en="Chemistry">রসায়ন</li>
           <li data-bn="জীববিজ্ঞান" data-en="Biology">জীববিজ্ঞান</li>
         </ul>
-        <a href="https://wa.me/8801723324738" target="_blank" rel="noopener" class="link-arrow" data-bn="বিস্তারিত জানুন" data-en="Learn more">বিস্তারিত জানুন</a>
+        <a href="https://wa.me/8801723324738?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%20%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%2C%20%E0%A7%AF%E0%A6%AE-%E0%A7%A7%E0%A7%A6%E0%A6%AE%20%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%B0%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener" class="link-arrow" data-bn="বিস্তারিত জানুন" data-en="Learn more">বিস্তারিত জানুন</a>
       </article>
       <article class="course-card">
         <div class="course-badge">03</div>
         <h3 data-bn="১১শ – ১২শ শ্রেণি" data-en="Class 11 – 12">১১শ – ১২শ শ্রেণি</h3>
-        <p data-bn="উচ্চতর গণিতের গভীরে যাওয়ার সময়। HSC ও ভর্তি পরীক্ষার জন্য পরিকল্পিত ও গোছানো প্রস্তুতি।" data-en="Time to go deep into Higher Math. A planned, organized preparation for HSC and admission tests.">উচ্চতর গণিতের গভীরে যাওয়ার সময়। HSC ও ভর্তি পরীক্ষার জন্য পরিকল্পিত ও গোছানো প্রস্তুতি।</p>
+        <p data-bn="উচ্চতর গণিতের গভীরে যাওয়ার সময়। HSC পরীক্ষার জন্য পরিকল্পিত ও গোছানো প্রস্তুতি।" data-en="Time to go deep into Higher Math. A planned, organized preparation for the HSC exam.">উচ্চতর গণিতের গভীরে যাওয়ার সময়। HSC পরীক্ষার জন্য পরিকল্পিত ও গোছানো প্রস্তুতি।</p>
         <ul class="subject-tags">
           <li data-bn="উচ্চতর গণিত" data-en="Higher Math">উচ্চতর গণিত</li>
         </ul>
-        <a href="https://wa.me/8801723324738" target="_blank" rel="noopener" class="link-arrow" data-bn="বিস্তারিত জানুন" data-en="Learn more">বিস্তারিত জানুন</a>
+        <a href="https://wa.me/8801723324738?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%20%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%2C%20%E0%A7%A7%E0%A7%A7%E0%A6%B6-%E0%A7%A7%E0%A7%A8%E0%A6%B6%20%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%B0%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener" class="link-arrow" data-bn="বিস্তারিত জানুন" data-en="Learn more">বিস্তারিত জানুন</a>
       </article>
     </div>
     <p class="batch-note" data-bn="ব্যাচের সময় জানতে সরাসরি যোগাযোগ করুন" data-en="Contact us directly for batch times">ব্যাচের সময় জানতে সরাসরি যোগাযোগ করুন</p>
@@ -333,31 +333,41 @@
 
       <!-- Contact form -->
       <div class="contact-form-card">
-        <h3 data-bn="বার্তা পাঠান" data-en="Send a Message">বার্তা পাঠান</h3>
-        <p class="muted" data-bn="নিচের ফর্মটি পূরণ করে আপনার বার্তা পাঠান — আমরা যত দ্রুত সম্ভব উত্তর দেব।" data-en="Fill in the form below to send us your message — we'll reply as soon as possible.">নিচের ফর্মটি পূরণ করে আপনার বার্তা পাঠান — আমরা যত দ্রুত সম্ভব উত্তর দেব।</p>
+        <h3 data-bn="ভর্তির তথ্য জানুন" data-en="Ask About Admission">ভর্তির তথ্য জানুন</h3>
+        <p class="muted" data-bn="ফর্মটি পূরণ করুন — তথ্যগুলো সরাসরি স্যারের WhatsApp-এ চলে যাবে।" data-en="Fill in the form — your details go straight to Sir's WhatsApp.">ফর্মটি পূরণ করুন — তথ্যগুলো সরাসরি স্যারের WhatsApp-এ চলে যাবে।</p>
 
         <form id="contactForm" class="contact-form" novalidate>
           <div class="form-row">
             <div class="form-group">
-              <label for="cf-name" data-bn="আপনার নাম" data-en="Your Name">আপনার নাম</label>
+              <label for="cf-name" data-bn="শিক্ষার্থীর নাম" data-en="Student's Name">শিক্ষার্থীর নাম</label>
               <input id="cf-name" name="name" type="text" required
-                data-bn-ph="পুরো নাম লিখুন" data-en-ph="Enter your full name" placeholder="পুরো নাম লিখুন" />
+                data-bn-ph="পুরো নাম লিখুন" data-en-ph="Enter full name" placeholder="পুরো নাম লিখুন" />
             </div>
             <div class="form-group">
-              <label for="cf-email" data-bn="ইমেইল" data-en="Email">ইমেইল</label>
-              <input id="cf-email" name="email" type="email" required
-                data-bn-ph="example@email.com" data-en-ph="example@email.com" placeholder="example@email.com" />
+              <label for="cf-phone" data-bn="মোবাইল নম্বর" data-en="Mobile Number">মোবাইল নম্বর</label>
+              <input id="cf-phone" name="phone" type="tel" inputmode="numeric" required
+                data-bn-ph="01XXXXXXXXX" data-en-ph="01XXXXXXXXX" placeholder="01XXXXXXXXX" />
             </div>
           </div>
           <div class="form-group">
-            <label for="cf-message" data-bn="বার্তা" data-en="Message">বার্তা</label>
-            <textarea id="cf-message" name="message" rows="5" required
-              data-bn-ph="আপনার বার্তা এখানে লিখুন..." data-en-ph="Write your message here..." placeholder="আপনার বার্তা এখানে লিখুন..."></textarea>
+            <label for="cf-class" data-bn="শ্রেণি" data-en="Class">শ্রেণি</label>
+            <select id="cf-class" name="cls" required>
+              <option value="" data-bn="শ্রেণি নির্বাচন করুন" data-en="Select class">শ্রেণি নির্বাচন করুন</option>
+              <option value="6-8" data-bn="৬ষ্ঠ – ৮ম শ্রেণি" data-en="Class 6 – 8">৬ষ্ঠ – ৮ম শ্রেণি</option>
+              <option value="9-10" data-bn="৯ম – ১০ম শ্রেণি" data-en="Class 9 – 10">৯ম – ১০ম শ্রেণি</option>
+              <option value="11-12" data-bn="১১শ – ১২শ শ্রেণি" data-en="Class 11 – 12">১১শ – ১২শ শ্রেণি</option>
+            </select>
           </div>
-          <button type="submit" class="btn btn-primary btn-block" id="cf-submit">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-            <span data-bn="বার্তা পাঠান" data-en="Send Message">বার্তা পাঠান</span>
+          <div class="form-group">
+            <label for="cf-message" data-bn="বার্তা (ঐচ্ছিক)" data-en="Message (optional)">বার্তা (ঐচ্ছিক)</label>
+            <textarea id="cf-message" name="message" rows="4"
+              data-bn-ph="কিছু জানতে চাইলে লিখুন..." data-en-ph="Write if you want to ask anything..." placeholder="কিছু জানতে চাইলে লিখুন..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-wa btn-block" id="cf-submit">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.3.7 2.9 1.1 4.6 1.1 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.7-1.2-4.2 0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8z"/></svg>
+            <span data-bn="WhatsApp-এ পাঠান" data-en="Send on WhatsApp">WhatsApp-এ পাঠান</span>
           </button>
+          <p class="form-note" data-bn="বাটনে চাপলে আপনার তথ্যসহ WhatsApp খুলবে — শুধু Send চাপুন।" data-en="WhatsApp will open with your details — just tap Send.">বাটনে চাপলে আপনার তথ্যসহ WhatsApp খুলবে — শুধু Send চাপুন।</p>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -401,9 +411,15 @@
     </div>
   </div>
   <div class="footer-bottom">
+    <p>© <span id="year">2026</span> SAGAR's Math Care. <span data-bn="সর্বস্বত্ব সংরক্ষিত।" data-en="All rights reserved.">সর্বস্বত্ব সংরক্ষিত।</span></p>
     <p>Developed by <a href="https://abmmahi.github.io/" target="_blank" rel="noopener">ABM MAHI</a></p>
   </div>
 </footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/8801723324738" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.3.7 2.9 1.1 4.6 1.1 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.7-1.2-4.2 0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8z"/></svg>
+</a>
 
 <script src="js/script.js"></script>
 </body>
